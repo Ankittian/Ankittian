@@ -295,7 +295,7 @@ def tagline():
   <g text-anchor="middle">
     <text class="m fit l1" x="{W/2}" y="112" font-size="40" letter-spacing="4" fill="{WHITE}" filter="url(#shadow)">CODE IN THE DARK.</text>
     <text class="m fit l2" x="{W/2}" y="164" font-size="40" letter-spacing="4" fill="none" stroke="{WHITE}" stroke-width="1.3">SHIP AT LIGHT SPEED.</text>
-    <text class="m sub" x="{W/2}" y="204" font-size="11.5" letter-spacing="3.2" fill="{WHITE}" fill-opacity=".78">3D Automations  ·  AGENTIC Systems  ·  Vision  ·  Finetuning </text>
+    <text class="m sub" x="{W/2}" y="204" font-size="11.5" letter-spacing="3.2" fill="{WHITE}" fill-opacity=".78">Automations  ·  AGENTIC Systems  ·  Vision  ·  Finetuning </text>
   </g>
   {grain(W, H, .08)}
   <rect width="{W}" height="{H}" fill="url(#vignette)" opacity=".6"/>
